@@ -1,0 +1,35 @@
+name: Bug report
+description: Report a crash, playback problem or interface issue.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "Reports are public. Remove keys, account details, private links and personal file paths."
+  - type: input
+    id: build
+    attributes:
+      label: Luma beta number and Windows version
+      placeholder: "Beta number from Settings, Windows 11"
+  - type: dropdown
+    id: source
+    attributes:
+      label: What were you playing?
+      options:
+        - Local file
+        - Spotify
+        - YouTube
+        - Radio
+        - Multiple sources
+        - Nothing
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      description: Include what you expected and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Extra details
+      description: For video issues include your GPU, monitor refresh rate, video quality and whether GPU saver was on.

@@ -1,0 +1,17 @@
+# Local builds and publisher files
+target/
+release/
+*.exe
+*.zip
+*.dpapi
+*.pfx
+*.pem
+*.key
+.env
+.env.*
+channel.json
+session-v1.json
+history.jsonl
+playlists.json
+appearance.json
+performance.txt
